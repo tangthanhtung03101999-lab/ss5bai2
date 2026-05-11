@@ -1,0 +1,14 @@
+ul{
+  life-style: none;
+}
+li
+{
+ background-color: rgb(239, 232, 232);
+ margin-bottom: 20px;
+ padding: 20px;
+}
+li:hover
+{
+    background-color: rgb(91, 87, 87);
+  
+}
